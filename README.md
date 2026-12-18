@@ -93,7 +93,7 @@ Ambiente de observabilidade em Kubernetes com Prometheus, Grafana, Alertmanager 
 </td>
 <td width="50%" valign="top">
 
-### 📚 <a href="https://github.com/JoaoXavier-AnalystM/PCA_Study">PCA Study</a>  
+### 📚 <a href="https://github.com/JoaoXavier-AnalystM/Prometheus-Certification-Notes">Prometheus Certification</a>  
 Estudos para certificação Prometheus Certified Associate (PCA), com laboratórios práticos, PromQL e arquitetura Prometheus.
 
 </td>
